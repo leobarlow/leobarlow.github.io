@@ -1,0 +1,12 @@
+X: 1
+T: Brighter
+R: Reel
+M: 4/4
+L: 1/8
+K: Dmaj
+C: Alex Sturbaum & Brian Lindsay
+D2 E2 |:F2-FA BA FE|F2-FA BA FE|AB F E2 D AB|FE2D CD AB|
+F2-FA BA FE|FE FA B2 AF|GA FE ED dc|1 AF ED EFED:|2 AF ED EFAc||
+|:dAFA fAeA|efz-f2 ed f|g2-ga eA ef|ge fg edcA|
+[1 dABA GAFA|DE2 D A,DFD|B,DFD CDEF|GABd cABc:|
+[2 B2 GA Bcdc|B2 FB ^defe|f g2 f eAce|ag ef fe dA||

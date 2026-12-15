@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="author" content="Leo Barlow" />
+    <meta name="description" content="Personal website" />
+    <link rel="shortcut icon" type="image/x-icon" href="/icons/favicon.ico" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="/css/styles.css" rel="stylesheet" />
+    <title>Leo Barlow</title>
+  </head>
+  <body>
+    <noscript>
+      <header>
+        <span>Please enable JavaScript to view this site in full.</span>
+      </header>
+    </noscript>
+    <header>
+      <h1>Leo Barlow</h1>
+      <nav>
+        <a href="/">About</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/music" class="selected">Music</a>
+        <a href="https://drive.google.com/file/d/1zUMXA3Rd7cSWm1dW9OrQqmUsY4qgBFTp/view?usp=sharing">CV</a>
+      </nav>
+    </header>
+    <main>
+      <p>I enjoy transcribing tunes and occasionally writing my own. You can find a selection below. See also my profile on <a href="https://thesession.org/members/144247">thesession.org<a>.</p>
+      </div>
+      <div id="tune1"></div>
+      <p><small>From Miranda Rutter's album 'Bird Tunes'.</small></p>
+      <div id="tune2"></div>
+      <p><small>The opening tune from Countercurrent's album 'Flow'.</small></p>
+      <div id="tune3"></div>
+      <p><small>The titular tune of Maura Shawn Scanlin's 2026 album.</small></p>
+      <div id="tune4"></div>
+      <p><small>A contemporary melodeon tune.</small></p>
+      <div id="tune5"></div>
+      <p><small>One of mine.</small></p>
+      <div id="tune6"></div>
+      <p><small>Ock <i>(noun)</i>: an <a href="https://en.wikipedia.org/wiki/The_ick">ick<a>, but in an awkward sense.</small></p>
+      <script src="https://cdn.jsdelivr.net/npm/abcjs@6.4.4/dist/abcjs-basic-min.js"></script>
+      <script>
+      fetch("Warbler's Rant.txt")
+        .then(response => response.text())
+        .then(abc => ABCJS.renderAbc("tune1", abc, {
+            responsive: "resize"
+        }));
+      </script>
+      <script>
+      fetch("Brighter.txt")
+        .then(response => response.text())
+        .then(abc => ABCJS.renderAbc("tune2", abc, {
+            responsive: "resize"
+        }));
+      </script>
+      <script>
+      fetch("Rule Of Three.txt")
+        .then(response => response.text())
+        .then(abc => ABCJS.renderAbc("tune3", abc, {
+            responsive: "resize"
+        }));
+      </script>
+      <script>
+      fetch("Boxism.txt")
+        .then(response => response.text())
+        .then(abc => ABCJS.renderAbc("tune4", abc, {
+            responsive: "resize"
+        }));
+      </script>
+      <script>
+      fetch("Drafty Ass Brass Monkey Door.txt")
+        .then(response => response.text())
+        .then(abc => ABCJS.renderAbc("tune5", abc, {
+            responsive: "resize"
+        }));
+      </script>
+      <script>
+      fetch("The Ock.txt")
+        .then(response => response.text())
+        .then(abc => ABCJS.renderAbc("tune6", abc, {
+            responsive: "resize"
+        }));
+      </script>
+    </main>
+    <footer>
+      <script src="/js/generateFooterCopyright.js"></script>
+      <nav id="social-icons" aria-label="Social">
+        <a href="" id="email-anchor"><img src="/icons/email.svg"></a>
+        <script src="/js/generateFooterEmail.js"></script>
+      </nav>
+    </footer>
+  </body>
+</html>

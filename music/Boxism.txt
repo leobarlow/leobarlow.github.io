@@ -1,0 +1,12 @@
+X: 1
+T: Boxism
+M: 3/4
+L: 1/8
+R: Three-two
+K: E dorian
+C:Julian Sutton
+V: Melody
+|:e2 Bd cA|BE1/2F1/2 GA FD|BG1/2A1/2 Bd cA|[M:4/4]BF1/2A1/2 Bd Bf Bd|
+[M:3/4]e2 Bd cA|BE1/2F1/2 GA FD|BG1/2A1/2 Bd cA|BA1/2B1/2 F4:||
+|:c>B Ac BA|BE1/2F1/2 GA Be|d2 BA1/2B1/2 df|ed1/2c1/2 AB EB|
+c>B Ac BA|BE1/2F1/2 GA Be|d2 BA1/2B1/2 df|ed1/2c1/2 AB-B2:||
