@@ -5,7 +5,7 @@ R:Jig
 C:Leo Barlow
 L:1/8
 K:D
-fg||:{g}afd dcB|AdA eAf|{f}gdB bgd|dec- cBA|
-{g}afd dcB|AdA eAf|{f}gdB bgd|1dcB Afg:||2dcB AFD||
-||:{A}B2 G2 BG|{B}c2 A2 cA|{c}d2 D DdD|dcB AFD|
-{A}B2 G2 BG|{B}c2 A2 cA|{c}dfa afd|1dcB AFD:|2dcB Afg||
+fg||:{g}afd dcB|AdA eAf|{f}gdB bgd|dec cBA|
+afd dcB|AdA eAf|{f}gdB bgd|1dcB Afg:||2dcB AFD||
+||:{A}B2G GBG|{B}c2A AcA|{c}d2 D DdD|dcB AFD|
+{A}B2G GBG|{B}c2A AcA|{c}dfa afd|1dcB AFD:|2dcB Afg||
