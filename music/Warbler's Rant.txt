@@ -8,7 +8,7 @@ C: Miranda Rutter
 V: Melody
 ||:gBef g f3|egfc e B3|cBgf gfed|cBcG FBef|
 gBef g f3|egfc e B3|ceab bgge|1eBBG {G}F E3:||2eBBG {G}FEFB||
-||AG-GE FGAB|cB(3(BAB) cBcd|e3 e dccd|eBef d3B|
-AG-GE FGAB|cB(3(BAB) cBcd|e3 e dcee|eBBG (3(FGF)EB|
-AG-GE FGAB|cB(3(BAB) cBcd|e3 e dccd|eBeg f2 ef|
+||AG2E FGAB|cB(3(BAB) cBcd|e3 e dccd|eBef d3B|
+AG2E FGAB|cB(3(BAB) cBcd|e3 e dcee|eBBG (3(FGF)EB|
+AG2E FGAB|cB(3(BAB) cBcd|e3 e dccd|eBeg f2 ef|
 gBef g f3|egfc e B3|cBed fegf|gfed eBef||
