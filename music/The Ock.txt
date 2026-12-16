@@ -6,7 +6,7 @@ M:4/4
 L:1/8
 K:A mixyolidian
 ||:{d}[ee][ee][ee] A2 AA=c|BGAG EABd|{d}eeee egfd|edBd c3d|{d}[ee][ee][ee] [de][de][de] [ce][ce]|
-[ce][=ce][ce][ce] BAGE|{G}AAAB AGEG||1 EFFE FABd:|2EFFE =F^FG^G||
+[ce][=ce][ce][ce] BAGE|{G}AAAB AGEG|1 EFFE FABd:|2EFFE =F^FG^G||
 ||^GAA GAA GA|A^GAA GAAA|GAA GAA GA|AGAA GAAA|
 FAA FAA FA|AFAA FAAA|EGGE GABd|edBd BAA^G|
 ^GAA GAA GA|A^GAA GAeA|GAA GAA GA|AGAA GAeA|
